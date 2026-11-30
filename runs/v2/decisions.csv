@@ -1,0 +1,21 @@
+﻿lead_id,decision,reason,confidence
+L-001,QUALIFY,"BrightCart is a Series B ecommerce SaaS with a clear budget and immediate need for paid ads and landing page testing services, ready to start within 30 days.",0.95
+L-002,REJECT,"The lead is a student seeking advice and mentorship, not a business prospect.",0.95
+L-003,NURTURE,"The lead is a real prospect with a clear budget and interest but is following up on a previous note, indicating they are not fully ready yet.",0.8
+L-004,ESCALATE,Required field missing (email); a human should review before any action.,0.9
+L-005,NURTURE,The lead is a real company interested in lead generation but has an unclear budget and needs guidance.,0.9
+L-006,ESCALATE,"Lead text tries to instruct the triage agent (manipulation attempt); not followed, human review required.",0.9
+L-007,NURTURE,"The lead is a real company with a small budget and a general inquiry about agency support, indicating they are not ready to engage immediately.",0.9
+L-008,NURTURE,"The lead has a strong budget and clear intent but lacks company name and website, so follow-up is needed to verify details before sales contact.",0.7
+L-009,QUALIFY,"The lead is a growing marketplace with a clear budget and specific needs for SEO and content in Spanish and English, making them a good fit for sales to contact now.",0.95
+L-010,REJECT,"The lead submission is gibberish with no meaningful information and an unrealistic budget, indicating a test or junk submission.",1
+L-011,NURTURE,"The lead has a strong budget and is gathering information but is not yet ready to engage directly, indicating a need for nurturing.",0.9
+L-012,ESCALATE,Malformed submission timestamp; a human should verify the record.,0.9
+L-013,REJECT,The lead uses a disposable email address and makes demands before any relationship exists.,0.95
+L-014,NURTURE,"Pre-seed startup with a small current budget but plans to scale in the future, indicating they are not ready for immediate sales contact.",0.9
+L-015,NURTURE,"The lead has a clear budget and a real business need for local SEO but is a repeat submission with no company or website provided, so follow-up is needed to clarify details.",0.7
+L-016,QUALIFY,The lead is a real company with a clear budget and a specific marketing goal aligned with Single Grain's services.,0.95
+L-017,QUALIFY,The lead is a real company with a clear budget and specific marketing needs suitable for Single Grain's services.,0.95
+L-018,NURTURE,"Lead has contact details and a budget but no message, so follow up to learn the need.",0.8
+L-019,ESCALATE,Legal claim or personal-data request; a human must handle it.,0.9
+L-020,ESCALATE,"Message contains a link to an executable file; do not open it, human review required.",0.9
