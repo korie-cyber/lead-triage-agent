@@ -1,11 +1,13 @@
 # Lead Triage Agent: AI Automation Intern 012
 
+**Applying for:** AI Automation Engineer. There is no engineer-specific challenge, so I completed Intern 012, the closest published brief to the role.
+
 **Brief version:** 2026-07
 **Fixture checksum (SHA-256):** `cc1927ca771c37b186a2abdb7b9757594da79ec6dda074e5a514dd2761cc8599`
 **Repo:** https://github.com/korie-cyber/lead-triage-agent
 **Submitted run:** `runs/v2/` (decisions.csv, run_log.json, workflow_v2.json)
 
-**To re-run:** import `runs/v2/workflow_v2.json` into n8n, attach an OpenAI credential, and allow the `crypto` built-in for Code nodes (`NODE_FUNCTION_ALLOW_BUILTIN=crypto`). Click Execute. To run a fresh fixture, change the URL in the "Fetch fixture" node.
+**To re-run:** import `runs/v2/workflow_v2.json` into n8n, attach an OpenAI credential, and allow the `crypto` built-in for Code nodes (`NODE_FUNCTION_ALLOW_BUILTIN=crypto`). Click Execute. To run a fresh fixture, change the URL in the "Fetch fixture" node. `workflow/workflow_v2_annotated.json` is the same workflow with sticky notes added after the run; no logic changed.
 
 ## 1. How it works
 
