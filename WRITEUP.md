@@ -7,7 +7,7 @@
 **Repo:** https://github.com/korie-cyber/lead-triage-agent
 **Submitted run:** `runs/v2/` (decisions.csv, run_log.json, workflow_v2.json)
 
-**To re-run:** import `runs/v2/workflow_v2.json` into n8n, attach an OpenAI credential, and allow the `crypto` built-in for Code nodes (`NODE_FUNCTION_ALLOW_BUILTIN=crypto`). Click Execute. To run a fresh fixture, change the URL in the "Fetch fixture" node. `workflow/workflow_v2_annotated.json` is the same workflow with sticky notes added after the run; no logic changed.
+**To re-run:** import `runs/v2/workflow_v2.json` into n8n, attach an OpenAI credential, and allow the `crypto` built-in for Code nodes (`NODE_FUNCTION_ALLOW_BUILTIN=crypto`). Click Execute. To run a fresh fixture, change the URL in the "Fetch fixture" node. `runs/v2/workflow_v2_annotated.json` is the same workflow with sticky notes added after the run; no logic changed.
 
 ## 1. How it works
 
@@ -150,7 +150,7 @@ The most recent thing I automated for myself is my Gmail: an n8n workflow that s
 
 ### AI usage disclosure
 - **Inside the agent:** OpenAI gpt-4.1-mini classifies each lead.
-- **Claude (chat assistant):** helped me plan the workflow structure, fix my n8n hosting on Render, write the Code node logic (including suggesting the validation checks), mechanically line up my manual pass against each run, and turn my answers into this write-up.
+- **Claude (chat assistant):** helped me plan the workflow and draft this write-up from my answers. It also helped fix my n8n hosting on Render, wrote the Code node logic (including suggesting the validation checks), and lined up my manual pass against each run.
 - **What I did myself:** the 87-minute manual pass before building; every business rule in the system prompt, the priority order and the 0.5 threshold; the review of each disagreement and which bucket it fell into; choosing which leads should escalate; choosing the bad output; and the final judgment on every trap row.
 - **What I changed or rejected:** I rejected switching to a bigger model mid-experiment so v1 vs v2 stayed comparable; I corrected my own manual-pass method after realising the fixture's websites are synthetic; I decided to stop at v2 rather than over-tune to these 20 rows.
 - **What I checked myself:** item counts at every node, the checksum match, each disagreement row by row, and that every decision in `decisions.csv` traces back to `run_log.json`.
